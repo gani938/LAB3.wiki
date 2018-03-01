@@ -22,7 +22,10 @@ User can either register or signin directly if already registered. User can also
 
 The user can enter the details and signup.
 
-img
+![](https://github.com/gani938/LAB3/blob/master/documentation/Login.PNG)
+
+### Code snippet for firebase
+![](https://github.com/gani938/LAB3/blob/master/documentation/code_login.PNG)
 
 Or the user can login using google credentials
 
